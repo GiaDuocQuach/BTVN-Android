@@ -1,0 +1,22 @@
+R_DEF: Internal format may change without notice
+local
+id edit_number
+id list_numbers
+id radio_group
+id rb_even
+id rb_fibo
+id rb_odd
+id rb_perfect
+id rb_prime
+id rb_square
+id text_empty
+layout activity_main
+string app_name
+string even
+string fibonacci
+string hint_number
+string no_result
+string odd
+string perfect
+string prime
+string square

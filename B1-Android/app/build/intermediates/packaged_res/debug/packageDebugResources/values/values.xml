@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ứng dụng chuyển đổi tiền tệ</string>
+    <string name="hint_amount">Nhập số tiền</string>
+    <string name="hint_result">Kết quả</string>
+    <string name="title_currency">Chuyển đổi tiền tệ</string>
+</resources>

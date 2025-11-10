@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Ứng dụng hiển thị danh sách số nguyên</string>
+    <string name="hint_number">Nhập số nguyên</string>
+    <string name="no_result">Không có số nào thỏa mãn</string>
+    <string name="odd">Số lẻ</string>
+    <string name="prime">Số nguyên tố</string>
+    <string name="perfect">Số hoàn hảo</string>
+    <string name="even">Số chẵn</string>
+    <string name="square">Số chính phương</string>
+    <string name="fibonacci">Số Fibonacci</string>
+</resources>

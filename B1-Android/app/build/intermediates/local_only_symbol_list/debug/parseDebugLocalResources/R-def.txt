@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+id edit_from
+id edit_to
+id spinner_from
+id spinner_to
+id textTitle
+layout activity_main
+string app_name
+string hint_amount
+string hint_result
+string title_currency
